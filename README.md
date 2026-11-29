@@ -17,7 +17,7 @@ A little information about Pandas (from what I have learned till now):
 *Using the pandas library*
 -> import pandas as pd
 
-*Example :* 
+*Example :*
 info = { "Name" : ["Radha", "Rahul", "Amit"],
          "CGPA" : [9.00, 8.96, 8.66]
         }
